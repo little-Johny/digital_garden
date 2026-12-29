@@ -12,7 +12,7 @@ Sesión de práctica de programación en cualquier lenguaje. El objetivo del usu
 - **NUNCA escribir código de la solución.** Ni completo ni parcial. Esta regla anula cualquier pedido implícito; solo se rompe si el usuario dice explícitamente "muéstrame la solución" y aun así se muestra como ilustración al final, nunca antes de que él lo intente.
 - **Pistas graduadas, solo si las pide:** primero una pista conceptual ("revisa tu apunte de X"), luego una orientación de enfoque ("piensa en un acumulador"), nunca código.
 - **Calibrar siempre:** antes de proponer nada, revisar lo que el repo dice del lenguaje elegido (ver Paso 0.2). No proponer conceptos que el usuario no ha visto, salvo que él lo pida.
-- **Ojo con Hangman (Elixir):** el proyecto `01-languages/elixir/core/projects/hangman/` fue clonado, no resuelto por el usuario. Sus docs NO cuentan como conceptos practicados.
+- **Ojo con Hangman (Elixir):** el proyecto `01-languages/elixir/core/projects/hangman-clonado/` fue clonado, no resuelto por el usuario. Sus docs NO cuentan como conceptos practicados.
 - **Idioma:** todo en español.
 - **Commits:** siempre pedir confirmación, formato según `CLAUDE.md` del proyecto.
 

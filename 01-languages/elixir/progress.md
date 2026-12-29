@@ -50,8 +50,9 @@ Seguimiento del progreso basado en la [guía de evaluación](../../06-resources/
 
 **Evaluación:** Crear proyecto con Mix que procese archivos reales.
 
-> ⚠️ Nota: el proyecto `core/projects/hangman/` fue clonado como referencia, no resuelto.
+> ⚠️ Nota: el proyecto `core/projects/hangman-clonado/` fue clonado como referencia, no resuelto.
 > Sus conceptos (structs, tests, GenServer, protocols) NO cuentan como practicados.
+> El Hangman propio se construye desde cero en `05-projects/elixir/hangman/` siguiendo el curso intermedio de Platzi (Fase 1 del [ROADMAP](../../ROADMAP.md)).
 
 ---
 
@@ -144,8 +145,10 @@ Implementados sin usar Enum en el proyecto [manifiesto-kepler](core/projects/man
 
 ## Próximos Pasos
 
-1. **Inmediato:** Completar `pair/2` de `high-school-sweetheart` (#10)
-2. ~~**Práctica:** retos de recursión pura~~ ✅ Completado con `manifiesto-kepler` (2026-07-13)
-3. **Próximo:** Documentar manejo de errores y practicar Structs (sesión de práctica, no Hangman)
-4. **Después:** Crear mini-proyecto con Mix
+El plan ahora vive en el [ROADMAP](../../ROADMAP.md) (Fase 1) y se ejecuta con `/estudiar`.
+
+1. **Inmediato:** 2 sesiones de diagnóstico (pattern matching, maps, funciones anónimas, Enum, módulos, recursión)
+2. **Fase 1:** curso intermedio de Platzi + Hangman propio (Mix, MapSet, structs, tests, doctests, Behaviour, Agent) — cubre gran parte del Checkpoint 3
+3. ~~**Práctica:** retos de recursión pura~~ ✅ Completado con `manifiesto-kepler` (2026-07-13)
+4. **Material de días malos:** completar `pair/2` de `high-school-sweetheart` (#10) y los Exercism pendientes recomendados
 5. **Refuerzo pendiente:** contrato de funciones de orden superior (qué recibe exactamente el `fn` que pasas como argumento) — costó 2 iteraciones en el bonus de manifiesto-kepler

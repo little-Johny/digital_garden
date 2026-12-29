@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "elixir \"$CLAUDE_PROJECT_DIR/.claude/hooks/tablero.exs\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}
