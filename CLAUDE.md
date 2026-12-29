@@ -25,9 +25,15 @@ Responde siempre en español.
 
 Los apuntes están en `01-languages/elixir/core/`. Explorar esa carpeta para encontrar el archivo relevante según el concepto a revisar.
 
+## Sistema de estudio
+
+El plan vive en `ROADMAP.md` (fases, semana tipo, recursos). La sesión diaria entra por `/estudiar`, que arma la sesión con `registro.md`, `repaso.md` y el inbox. Las capturas del trabajo llegan por `/capturar` y las lecciones de reviews por `/autopsia-pr` (skills globales, fuente en `07-tools/claude-code/skills/`). El tablero de `.claude/hooks/tablero.exs` se muestra al abrir la sesión.
+
+**Repo público:** todo lo que se escribe aquí es genérico. Código, lógica de negocio, rutas, clientes o datos del trabajo van a `~/Dev/mono/notas/` (repo local privado).
+
 ## Convenciones de commits
 
-Formato: `tipo: descripcion en español`
+Formato: `tipo: Description in English` (Conventional Commits; verbo en imperativo con mayúscula, sin punto final).
 
 Tipos usados:
 - `feat:` — solución de ejercicio o nueva funcionalidad
