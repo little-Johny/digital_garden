@@ -9,4 +9,6 @@ Una línea por sesión. La escriben `/estudiar` y `/autopsia-pr`; el tablero la 
 
 ## Sesiones
 
+- 2026-12-28 | normal | 60 | Arquitectura de software: clases 1–6 (módulo 1)
+
 ## Cierres semanales

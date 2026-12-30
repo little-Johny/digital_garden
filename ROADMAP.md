@@ -106,6 +106,17 @@ Pragmatic vuelve en la Fase 3: para entonces ya conoceré los conceptos y el ing
   - [ ] Worktrees y sesiones en paralelo
   - [ ] Evals: cómo saber si un prompt o una skill funciona
 
+### Arquitectura de software (curso en paralelo)
+
+Platzi "Curso de Fundamentos de Arquitectura de Software" (24 clases). Se agregó el 2026-12-29. Apuntes en [`03-architecture/fundamentals/`](03-architecture/fundamentals/); se repasa con preguntas de memoria antes de pasar los apuntes al repo.
+
+- [x] Módulo 1 — Contexto (clases 1–6)
+- [ ] Módulo 2 — Frugalidad (clases 7–10)
+- [ ] Módulo 3 — Estructura del software (clases 11–16)
+- [ ] Módulo 4 — Diseño del software (clases 17–19)
+- [ ] Módulo 5 — Proyecto (clases 20–22)
+- [ ] Epílogo (clases 23–24)
+
 ### Criterio
 
 - Cada review de trabajo pasa por `/autopsia-pr` → patrón en [`02-concepts/criterio/`](02-concepts/criterio/README.md).
