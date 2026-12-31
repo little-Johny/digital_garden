@@ -10,5 +10,6 @@ Una línea por sesión. La escriben `/estudiar` y `/autopsia-pr`; el tablero la 
 ## Sesiones
 
 - 2026-12-28 | normal | 60 | Arquitectura de software: clases 1–6 (módulo 1)
+- 2026-12-30 | diagnostico | 45 | Diagnóstico 1 en código: pattern matching, maps y keyword lists, funciones anónimas
 
 ## Cierres semanales

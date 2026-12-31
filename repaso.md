@@ -27,5 +27,9 @@ Repetición espaciada con cajas (sistema Leitner). `/estudiar` toma las pregunta
 - [c1 · 2026-12-30] ¿Qué es una fitness function? Da un ejemplo concreto que podrías escribir. — 03-architecture/fundamentals/05-architecture-bad-practices.md
 - [c1 · 2026-12-30] ¿Por qué correr reportes pesados sobre la base de datos operacional es una mala práctica, y cómo se evita? — 03-architecture/fundamentals/05-architecture-bad-practices.md
 - [c1 · 2026-12-30] ¿Qué significa "el medio es el mensaje" al comunicar una arquitectura? — 03-architecture/fundamentals/06-problem-vs-solution-space.md
+- [c1 · 2027-01-01] ¿Por qué `if edad >= 18 do true else false end` es redundante? — 05-projects/practice/diagnostico/01.exs
+- [c1 · 2027-01-01] ¿Qué devuelve `"abc" <= 0` en Elixir y por qué no lanza error? — 05-projects/practice/diagnostico/01.exs
+- [c1 · 2027-01-01] ¿Por qué en un guard conviene validar el tipo correcto (`is_number`) en lugar de excluir los incorrectos (`is_string`)? — 05-projects/practice/diagnostico/01.exs
+- [c1 · 2027-01-01] En un guard que mezcla `and` y `or`, ¿por qué van paréntesis alrededor del `or`? — 05-projects/practice/diagnostico/01.exs
 
 ## Dominadas

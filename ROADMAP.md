@@ -18,7 +18,7 @@ Plan acordado el 2026-11-30. Una fase a la vez, con **1 frente principal + 1 sec
 
 ### Diagnóstico
 
-- [ ] Diagnóstico 1 — pattern matching, maps y keyword lists, funciones anónimas
+- [x] Diagnóstico 1 — pattern matching, maps y keyword lists, funciones anónimas
 - [ ] Diagnóstico 2 — Enum y pipe, módulos, recursión
 
 ### Elixir + Hangman

@@ -152,3 +152,4 @@ El plan ahora vive en el [ROADMAP](../../ROADMAP.md) (Fase 1) y se ejecuta con `
 3. ~~**Práctica:** retos de recursión pura~~ ✅ Completado con `manifiesto-kepler` (2026-07-13)
 4. **Material de días malos:** completar `pair/2` de `high-school-sweetheart` (#10) y los Exercism pendientes recomendados
 5. **Refuerzo pendiente:** contrato de funciones de orden superior (qué recibe exactamente el `fn` que pasas como argumento) — costó 2 iteraciones en el bonus de manifiesto-kepler
+6. **Refuerzo pendiente (Diagnóstico 1, 2026-12-30):** orden de comparación entre tipos (`number < atom < ... < bitstring`, por eso `"abc" <= 0` da `false`), guards de tipo en positivo (`is_number`) y precedencia de `and` sobre `or` en guards. Las comparaciones ya devuelven boolean: un `if` que devuelve `true`/`false` sobra.
