@@ -9,7 +9,7 @@ Entrada única de la sesión diaria. El usuario aprende a la antigua: escribe to
 
 ## Reglas
 
-- **Lo escribe el usuario:** el código, las explicaciones y el texto de los apuntes. Claude pregunta, señala y verifica. Pistas graduadas solo si las pide: pregunta guía → pista conceptual (qué apunte revisar) → orientación de enfoque. Si pide ver una solución, mostrarla al final como ilustración (regla del `CLAUDE.md`).
+- **Lo escribe el usuario:** el código, las explicaciones y la base de los apuntes. Claude pregunta, señala y verifica. Pistas graduadas solo si las pide: pregunta guía → pista conceptual (qué apunte revisar) → orientación de enfoque. Si pide ver una solución, mostrarla al final como ilustración (regla del `CLAUDE.md`).
 - **Repo público:** todo lo que se escribe aquí es genérico. Código, lógica de negocio, rutas o datos del trabajo van a `~/Dev/mono/notas/`.
 - **Hangman clonado:** `01-languages/elixir/core/projects/hangman-clonado/` es código de otra persona. Las pistas salen de los apuntes y la documentación, y el Hangman del usuario se revisa por sí mismo, sin compararlo con ese.
 - **Tiempo:** cada bloque tiene minutos. Cuando un bloque se pasa, avisar y proponer cortar o mover lo que falta a la próxima sesión.
@@ -41,7 +41,7 @@ Entrada única de la sesión diaria. El usuario aprende a la antigua: escribe to
 2. **Transcribir** literal, siguiendo `06-resources/formato-cuaderno.md`, a `00-inbox/cuaderno/AAAA-MM-DD-FUENTE-NN.md`. Cada palabra dudosa queda como `[?ilegible]` y se le pregunta al usuario antes de seguir.
 3. **Recuperación.** Por cada línea `*` y `?`, el usuario explica sin mirar el cuaderno. Claude señala errores u omisiones con una pregunta o pista y el usuario corrige. En las `?`, Claude responde breve como consultor y luego el usuario lo re-explica con sus palabras. Termina cuando cada `*` y `?` tiene una explicación del usuario sin errores pendientes.
 4. **Guardar:**
-   - Explicaciones del usuario → apunte del concepto en `01-languages/<lang>/core/fundamentals/` (si no existe, crearlo con las convenciones de scaffold-note). Su texto va tal cual; Claude solo corrige ortografía.
+   - Explicaciones del usuario → apunte del concepto en `01-languages/<lang>/core/fundamentals/` (si no existe, crearlo con las convenciones de scaffold-note). Un solo texto por concepto: parte de su redacción e integra las correcciones sin marcarlas. Lo que falló va a `repaso.md`.
    - Líneas `EN` → `06-resources/ingles/glosario.md`.
    - 2–3 preguntas de repaso por concepto, y una por cada `!` → `repaso.md` (`c1`, fecha de mañana, con la fuente).
 5. **Inbox** (si queda tiempo; si no, va al próximo calentamiento): cada `- [ ]` se convierte en pregunta de repaso, en ítem para estudiar o en una respuesta rápida del usuario. Marcarlo `[x]` y moverlo al historial.

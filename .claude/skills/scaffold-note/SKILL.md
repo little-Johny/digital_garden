@@ -68,7 +68,7 @@ Nivel de detalle: dejar el esqueleto utilizable, con los puntos clave esbozados,
 1. Confirmar al usuario la ruta donde se creó el archivo.
 2. Resumir en 1-2 líneas qué incluye el esqueleto.
 3. Preguntar si quiere ajustar algo antes de proponer el commit.
-4. Al confirmar commit, sugerir mensaje en formato `docs: <descripción en español>` (ver convenciones en `CLAUDE.md`).
+4. Al confirmar commit, sugerir mensaje en formato `docs: <Description in English>` (ver convenciones en `CLAUDE.md`).
 
 ## Notas
 

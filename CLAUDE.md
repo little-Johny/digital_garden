@@ -1,33 +1,8 @@
 # CLAUDE.md — Digital Garden
 
-## Idioma
-Responde siempre en español.
-
-## Estructura del proyecto
-
-```
-/
-├── 00-inbox/          # Notas rápidas pendientes
-├── 01-languages/
-│   └── <lang>/
-│       ├── core/      # Apuntes de fundamentos del lenguaje
-│       ├── exercism/  # Ejercicios de Exercism (uno por carpeta)
-│       └── progress.md
-├── 02-concepts/       # Teoria agnóstica al lenguaje
-├── 03-architecture/   # Patrones, diseño de sistemas
-├── 04-devops/         # Docker, CI/CD, infraestructura
-├── 05-projects/       # Snippets, PoCs
-├── 06-resources/      # Bibliografía, templates, recursos
-└── 07-tools/          # Herramientas agnósticas (Claude Code, etc.)
-```
-
-### Apuntes de Elixir
-
-Los apuntes están en `01-languages/elixir/core/`. Explorar esa carpeta para encontrar el archivo relevante según el concepto a revisar.
-
 ## Sistema de estudio
 
-El plan vive en `ROADMAP.md` (fases, semana tipo, recursos). La sesión diaria entra por `/estudiar`, que arma la sesión con `registro.md`, `repaso.md` y el inbox. Las capturas del trabajo llegan por `/capturar` y las lecciones de reviews por `/autopsia-pr` (skills globales, fuente en `07-tools/claude-code/skills/`). El tablero de `.claude/hooks/tablero.exs` se muestra al abrir la sesión.
+El plan vive en `ROADMAP.md` (fases, semana tipo, recursos). La sesión diaria entra por `/estudiar`, que arma la sesión con `registro.md`, `repaso.md` y el inbox. Las capturas del trabajo llegan por `/capturar` y las lecciones de reviews por `/autopsia-pr` (skills globales, fuente en `07-tools/claude-code/skills/`). Los apuntes de Elixir están en `01-languages/elixir/core/`. El tablero de `.claude/hooks/tablero.exs` se muestra al abrir la sesión.
 
 **Repo público:** todo lo que se escribe aquí es genérico. Código, lógica de negocio, rutas, clientes o datos del trabajo van a `~/Dev/mono/notas/` (repo local privado).
 
@@ -39,11 +14,6 @@ Tipos usados:
 - `feat:` — solución de ejercicio o nueva funcionalidad
 - `docs:` — apuntes, documentación
 - `chore:` — tareas de mantenimiento
-
-Ejemplos reales del proyecto:
-- `feat: Add Elixir Exercism #16 exercise 'Name Badge' with initial files`
-- `feat: Resolve Name Badge exercism #16`
-- `docs: Add Charlists and Bitwise operators documentation to Elixir core fundamentals`
 
 Siempre pedir confirmación antes de hacer un commit.
 
